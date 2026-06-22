@@ -1,0 +1,21 @@
+patient_id,risk_score,risk_tier,actual,predicted,top_risk_factors,number_inpatient,discharge_disposition_id,num_lab_procedures
+17350,0.823,HIGH,0,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",12,1,63
+11105,0.807,HIGH,0,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",10,1,45
+10913,0.802,HIGH,0,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",11,1,49
+2467,0.798,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",9,1,24
+16261,0.797,HIGH,0,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",10,1,44
+63,0.784,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",8,6,52
+515,0.782,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",12,1,23
+5050,0.763,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",8,1,68
+4650,0.763,HIGH,0,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",12,1,75
+639,0.761,HIGH,0,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",11,3,48
+8589,0.761,HIGH,0,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",16,1,65
+1707,0.755,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",8,1,9
+9233,0.754,HIGH,0,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",6,6,53
+16182,0.753,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",8,1,62
+18693,0.753,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",8,1,35
+2939,0.75,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",6,4,41
+12178,0.749,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",9,1,64
+259,0.748,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",7,1,48
+17969,0.748,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",5,3,43
+3680,0.745,HIGH,1,1,"number_inpatient, discharge_disposition_id, num_lab_procedures",16,1,17
